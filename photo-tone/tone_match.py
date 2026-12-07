@@ -19,6 +19,10 @@ from PIL import Image, ImageOps
 
 PCTS = [1, 5, 25, 50, 75, 95, 99]          # 밝기 분포 기준점(백분위)
 EXTS = {".jpg", ".jpeg", ".png", ".webp", ".tif", ".tiff"}
+try:                                         # 아이폰 HEIC 지원 (pip install pillow-heif)
+    import pillow_heif; pillow_heif.register_heif_opener(); EXTS |= {".heic", ".heif"}
+except ImportError:
+    pass
 
 # 프리셋: L 백분위(0~100), a/b 평균(+a 붉음, +b 노랑=따뜻함), 채도 표준편차
 PRESETS = {
@@ -108,7 +112,7 @@ def iter_images(inputs):
     for i in inputs:
         p = Path(i)
         if p.is_dir():
-            yield from sorted(x for x in p.rglob("*") if x.suffix.lower() in EXTS)
+            yield from sorted(x for x in p.rglob("*") if x.suffix.lower() in EXTS and "_톤보정" not in str(x) and not x.name.startswith("_"))
         elif p.suffix.lower() in EXTS:
             yield p
 
