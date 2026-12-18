@@ -1,0 +1,2 @@
+2026-12-18 14:22 [d] session start: 1 storage=ok 2 scan=files 0 parsed 0 3 review=last never, marker absent 6 staged=none 7 log=0 entries 4 stamp=block v3.15.0 = template v3.15.0; 4-5 appended by the session
+2026-12-18 14:22 [d] session start 4-5: activation=CLAUDE.md block present (installed this session, not in context; skill loaded via listing) concurrency=n/a per-file log

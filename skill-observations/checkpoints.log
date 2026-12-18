@@ -1,0 +1,3 @@
+2026-12-18 14:22 [d] workspace: created=observation-log,observation-log/archive,last-review-date.txt,cross-cutting-principles.md
+2026-12-18 14:22 [d] session-start scan: files=0 parsed=0 principles=0
+2026-12-18 14:22 [d] task headroom-ai install: none logged — no user correction; pip dependency conflict (certifi/charset-normalizer) is a package-resolution issue, not skill methodology

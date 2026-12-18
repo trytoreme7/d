@@ -1,0 +1,1 @@
+DUE: starter-set reconciliation — skill-observations/starter-principles-reviewed.txt is absent; offer once, in a review or a session opened for skill work, never in another task's reply; a session that gets no answer writes the marker as 'offered: v6 1' (references/starter-principles.md, Reconciliation)
